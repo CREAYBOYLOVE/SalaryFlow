@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.SalaryFlow" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#060E23</item>
+        <item name="android:statusBarColor">#060E23</item>
+        <item name="android:navigationBarColor">#060E23</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+</resources>
